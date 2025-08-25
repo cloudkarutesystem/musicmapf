@@ -1,0 +1,33 @@
+body, html {
+  margin: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  padding: 10px;
+  background: #1db954;
+  color: white;
+}
+
+#controls {
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+  background: #eee;
+}
+
+#map {
+  height: 85vh;
+  width: 100%;
+}
+
+.leaflet-popup-content label {
+  display: block;
+  margin: 5px 0;
+}
+
+.leaflet-popup-content input, select {
+  width: 95%;
+}
